@@ -29,5 +29,5 @@ for data in datas:
 df = pd.DataFrame(linhas, columns=["data", "equipe", "agentes_escalados", "agentes_presentes",
                                    "chamadas_recebidas", "chamadas_atendidas",
                                    "tma_segundos", "csat", "nps"])
-df.to_csv("kpis_atendimento.csv", index=False)
+df.to_csv("data/kpis_atendimento.csv", index=False)
 print(df.shape)
